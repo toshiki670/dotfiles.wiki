@@ -36,7 +36,7 @@
     1. o  :  Create a new empty GPT.
 
     Boot
-    $ mkfs.fat -vcF 32 -n boot /dev/nvme*n*p*
+    $ mkfs.fat -vcF 32 -n BOOT /dev/nvme*n*p*
     ```
 
 1. Make boot key
